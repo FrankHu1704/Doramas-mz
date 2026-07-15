@@ -11,7 +11,7 @@ Catálogo e organizador de doramas (novelas coreanas, japonesas e asiáticas em 
 - **lucide-react** para ícones
 - PWA (manifest + service worker leve, instalável)
 
-## ⚠️ Banco de dados compartilhado
+## Banco de dados compartilhado
 
 Este projeto usa o mesmo projeto Supabase (`Senga`) de outra aplicação não relacionada (Joana Store), porque a organização já estava no limite de projetos gratuitos. Para evitar qualquer conflito:
 
